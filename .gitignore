@@ -1,0 +1,20 @@
+# Python environments & cache
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Generated experiment outputs (keep folder structure via .gitkeep)
+results/traces/*
+!results/traces/.gitkeep
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

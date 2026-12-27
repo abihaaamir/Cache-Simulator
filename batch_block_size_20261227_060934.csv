@@ -1,0 +1,4 @@
+Workload Name,Input Size,Trace Length,Cache Capacity,Block Size,Cache Organization,Associativity,Replacement Policy,Cache Hits,Cache Misses,Hit Rate,Miss Rate
+Binary Search,5000 elements (100 queries),1222,1 KB,16 B,Set Associative,4-way,FIFO,588,634,0.481178,0.518822
+Binary Search,5000 elements (100 queries),1222,1 KB,32 B,Set Associative,4-way,FIFO,547,675,0.447627,0.552373
+Binary Search,5000 elements (100 queries),1222,1 KB,64 B,Set Associative,4-way,FIFO,531,691,0.434534,0.565466

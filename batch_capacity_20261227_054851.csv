@@ -1,0 +1,6 @@
+Workload Name,Input Size,Trace Length,Cache Capacity,Block Size,Cache Organization,Associativity,Replacement Policy,Cache Hits,Cache Misses,Hit Rate,Miss Rate
+Matrix Multiplication (IJK),32x32,66560,1 KB,16 B,Set Associative,4-way,FIFO,30816,35744,0.462981,0.537019
+Matrix Multiplication (IJK),32x32,66560,2 KB,16 B,Set Associative,4-way,FIFO,30896,35664,0.464183,0.535817
+Matrix Multiplication (IJK),32x32,66560,4 KB,16 B,Set Associative,4-way,FIFO,31088,35472,0.467067,0.532933
+Matrix Multiplication (IJK),32x32,66560,8 KB,16 B,Set Associative,4-way,FIFO,57712,8848,0.867067,0.132933
+Matrix Multiplication (IJK),32x32,66560,16 KB,16 B,Set Associative,4-way,FIFO,64512,2048,0.969231,0.030769

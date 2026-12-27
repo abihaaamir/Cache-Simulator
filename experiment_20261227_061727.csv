@@ -1,0 +1,24 @@
+Workload Name,Input Size,Trace Length,Cache Capacity,Block Size,Cache Organization,Associativity,Replacement Policy,Cache Hits,Cache Misses,Hit Rate,Miss Rate
+Matrix Multiplication (IJK),32x32,98304,2 KB,32 B,Set Associative,2-way,LRU,62024,36280,0.630941,0.369059
+Matrix Multiplication (IJK),32x32,66560,1 KB,16 B,Set Associative,4-way,FIFO,30816,35744,0.462981,0.537019
+Matrix Multiplication (IJK),32x32,66560,1 KB,16 B,Set Associative,4-way,FIFO,30816,35744,0.462981,0.537019
+Matrix Multiplication (IJK),32x32,66560,2 KB,16 B,Set Associative,4-way,FIFO,30896,35664,0.464183,0.535817
+Matrix Multiplication (IJK),32x32,66560,4 KB,16 B,Set Associative,4-way,FIFO,31088,35472,0.467067,0.532933
+Matrix Multiplication (IJK),32x32,66560,8 KB,16 B,Set Associative,4-way,FIFO,57712,8848,0.867067,0.132933
+Matrix Multiplication (IJK),32x32,66560,16 KB,16 B,Set Associative,4-way,FIFO,64512,2048,0.969231,0.030769
+Matrix Multiplication (IKJ),32x32,99328,1 KB,16 B,Set Associative,4-way,FIFO,78080,21248,0.786082,0.213918
+Sequential Array Traversal,5000 elements,5000,1 KB,16 B,Set Associative,4-way,FIFO,2500,2500,0.5,0.5
+Linked List Traversal,5000 nodes,5000,1 KB,16 B,Set Associative,4-way,FIFO,0,5000,0.0,1.0
+Linear Search,5000 elements (100 queries),330921,1 KB,16 B,Set Associative,4-way,FIFO,165440,165481,0.499938,0.500062
+Binary Search,5000 elements (100 queries),1222,1 KB,16 B,Set Associative,4-way,FIFO,588,634,0.481178,0.518822
+Binary Search,5000 elements (100 queries),1222,1 KB,16 B,Set Associative,4-way,FIFO,588,634,0.481178,0.518822
+Binary Search,5000 elements (100 queries),1222,1 KB,32 B,Set Associative,4-way,FIFO,547,675,0.447627,0.552373
+Binary Search,5000 elements (100 queries),1222,1 KB,64 B,Set Associative,4-way,FIFO,531,691,0.434534,0.565466
+Binary Search,5000 elements (100 queries),1222,1 KB,16 B,Direct Mapped,1-way,None (Direct Mapped),605,617,0.49509,0.50491
+Binary Search,5000 elements (100 queries),1222,1 KB,16 B,Set Associative,2-way,FIFO,590,632,0.482815,0.517185
+Binary Search,5000 elements (100 queries),1222,1 KB,16 B,Set Associative,4-way,FIFO,588,634,0.481178,0.518822
+Binary Search,5000 elements (100 queries),1222,1 KB,16 B,Set Associative,8-way,FIFO,578,644,0.472995,0.527005
+Binary Search,5000 elements (100 queries),1222,1 KB,16 B,Fully Associative,64-way (Full),FIFO,562,660,0.459902,0.540098
+Binary Search,5000 elements (100 queries),1222,1 KB,16 B,Set Associative,4-way,LRU,648,574,0.530278,0.469722
+Binary Search,5000 elements (100 queries),1222,1 KB,16 B,Set Associative,4-way,FIFO,588,634,0.481178,0.518822
+Binary Search,5000 elements (100 queries),1222,1 KB,16 B,Set Associative,4-way,Random,616,606,0.504092,0.495908
